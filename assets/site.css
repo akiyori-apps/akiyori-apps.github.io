@@ -1,0 +1,70 @@
+:root{--ink:#201e1b;--gold:#ffcb50;--red:#aa301a;--line:#d9d3c7}
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.95 -apple-system,BlinkMacSystemFont,"Hiragino Sans","Yu Gothic",sans-serif;color:var(--ink);background:#faf8f2;overflow-wrap:anywhere;line-break:strict}
+.wrap{width:min(1120px,90%);margin:auto}
+header,footer{background:var(--ink);color:white}
+header .wrap,footer .wrap,nav,.brand,.intro{display:flex;align-items:center;gap:24px}
+header .wrap,footer .wrap{justify-content:space-between;padding-block:21px}
+a{color:var(--red);text-underline-offset:.23em;font-weight:650}
+a:hover{opacity:.8}
+:focus-visible{outline:3px solid #398ded;outline-offset:4px}
+nav a,.brand{color:inherit;text-decoration:none}
+nav a{font-size:14px}
+nav [aria-current]{color:var(--gold)}
+.brand{font:bold 21px Arial,sans-serif;gap:12px}
+.brand i{width:25px;height:20px;transform:skew(-19deg);background:repeating-linear-gradient(var(--gold) 0 4px,transparent 4px 8px)}
+h1,h2,h3,.lead{line-height:1.48;letter-spacing:-.035em;margin:0;font-weight:800}
+h1{font-size:clamp(25px,4.3vw,50px)}
+h2{font-size:clamp(21px,3vw,29px)}
+h3{font-size:21px}
+p{margin:14px 0}
+main.wrap{padding-block:60px 84px}
+.hero{display:grid;grid-template-columns:1.12fr 1fr;align-items:center;gap:5%;padding:12px 0 74px}
+.tag,.intro{font-size:14px;font-weight:700;color:var(--red);margin-bottom:16px}
+.lead{font-size:clamp(21px,2.4vw,30px);margin-block:22px 14px}
+.button{display:inline-block;background:var(--ink);color:white;padding:12px 22px;border-radius:6px;text-decoration:none;margin-top:14px}
+.ticket{display:flex;transform:rotate(-5deg);box-shadow:0 18px 27px #33210225;border-radius:13px;background:var(--gold);padding:10px;position:relative;margin:0 3%}
+.poster,.stub{display:flex;flex-direction:column;align-items:center;justify-content:space-evenly;border:2px solid}
+.poster{width:76%;background:radial-gradient(ellipse,#50392c,#201e1b 75%);color:var(--gold);padding:18px 0;border-color:var(--ink);gap:12px}
+.poster img{width:50%;height:auto;border-radius:23%;box-shadow:0 0 0 2px #ffd375}
+.poster b{font:bold 11px Arial;letter-spacing:.32em}
+.poster strong{font:italic 1000 clamp(15px,2.1vw,26px) Arial;letter-spacing:-.045em}
+.stub{width:24%;border-left:dashed 2px;font:700 11px Arial;text-align:center}
+.stub b{display:block;font-size:clamp(21px,3vw,36px)}
+.stub i{width:64%;height:19%;background:repeating-linear-gradient(90deg,#222 0 2px,transparent 2px 4px,#222 4px 5px,transparent 5px 8px,#222 8px 12px,transparent 12px 13px)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:24px}
+.grid section{border-top:2px solid;padding-top:14px}
+em{font:italic 900 28px Arial;color:var(--red);display:block;margin-bottom:10px}
+aside,.box{background:#f5ebd8;border-radius:12px;margin-top:36px;padding:clamp(18px,4vw,36px)}
+main:not(.index){max-width:760px}
+main:not(.index) h1{font-size:clamp(22px,6.4vw,40px)}
+.intro{gap:12px}
+.intro img{border-radius:10px}
+main:not(.index) h2{font-size:clamp(19px,4vw,24px);margin-bottom:12px}
+main:not(.index) section:not(.box){border-top:1px solid var(--line);margin-top:34px;padding-top:30px}
+dt,summary{font-weight:bold}
+dt{margin-top:18px}
+dd,.notice{margin:6px 0;padding-left:16px;border-left:4px solid var(--gold)}
+ol,ul{padding-left:1.5em}
+li{margin-bottom:8px}
+.mail{font-size:clamp(15px,4.5vw,22px)}
+details{border-bottom:1px solid var(--line);padding:14px 0}
+summary{cursor:pointer}
+footer small{color:#ddd}
+@media(max-width:800px){
+header .wrap,footer .wrap{flex-direction:column;gap:14px;padding:16px 0}
+nav{gap:clamp(8px,3vw,20px);flex-wrap:wrap;justify-content:center}
+nav a{font-size:clamp(11px,3.3vw,14px)}
+main.wrap{padding-block:34px 48px}
+.hero,.grid{grid-template-columns:1fr;gap:20px}
+.hero{padding:0 0 45px}
+.ticket{grid-row:1;width:min(88%,365px);margin:14px auto 20px;transform:rotate(-4deg)}
+.poster{padding:12px 0;gap:9px}
+.poster img{width:44%}
+.copy{text-align:center}
+h1{font-size:clamp(25px,8vw,40px)}
+.copy p:not(.lead){font-size:15px;text-wrap:pretty}
+.copy p:not(.lead) br{display:none}
+.grid{gap:12px}
+.grid em{float:left;margin:0 14px 0 0}
+}
